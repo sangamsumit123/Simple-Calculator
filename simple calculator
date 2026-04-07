@@ -1,0 +1,15 @@
+# calculator
+num1 = float(input("entre first munber: "))
+op = input("enter operator (+, -, *, /)")
+num2 = float(input("entre second number: "))
+
+if op == "+":
+    print("result: ", num1 + num2)
+elif op == "-":
+    print("result: ", num1 - num2)
+elif op == "*":
+    print("result: ", num1 * num2)
+elif op == "/":
+    print("result: ", num1 / num2)
+else:
+    print("invalid operator")
